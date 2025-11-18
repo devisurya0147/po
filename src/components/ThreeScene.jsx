@@ -9,7 +9,7 @@ import styles from '../styles/ThreeScene.module.css'
 extend({ MeshLineGeometry, MeshLineMaterial })
 
 // ✅ Preload model and texture from /public/assets
-useGLTF.preload('/assets/Project Name.glb')
+useGLTF.preload('/assets/1212.glb')
 useTexture.preload('/assets/tagstrip.png')
 
 function Band({ maxSpeed = 50, minSpeed = 10 }) {
@@ -18,7 +18,7 @@ function Band({ maxSpeed = 50, minSpeed = 10 }) {
   const segmentProps = { type: 'dynamic', canSleep: true, colliders: false, angularDamping: 2, linearDamping: 2 }
 
   // ✅ Load your new GLB model
-  const { scene } = useGLTF('/assets/Project Name.glb')
+  const { scene } = useGLTF('/assets/1212.glb')
   const texture = useTexture('/assets/tagstrip.png')
   const { width, height } = useThree((state) => state.size)
 
